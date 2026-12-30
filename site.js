@@ -40,7 +40,7 @@ function countdown(){
   const date = new Date();
   const today = Date.UTC(date.getFullYear(),date.getMonth(),date.getDate());
   const days = (Date.parse(document.querySelector('time').dateTime)-today)/86400000;
-  $('count').textContent = days > 0 ? days + (days===1?' day':' days') + ' to target' : 'Check Discord for status';
+  $('count').textContent = days > 0 ? days + (days===1?' day':' days') + ' to go' : 'Check Discord for status';
   if(days<=0){
     document.querySelectorAll('a[href*="discord.gg"]').forEach(a=>a.href='https://discord.gg/28tzVgxzC9');
     document.querySelector('.launch div:last-child').innerHTML='<strong>Community</strong><br>Find your team on Discord';
